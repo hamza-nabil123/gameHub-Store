@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15",
+    "category": "Electronics",
+    "subcategory": "mobile",
+    "price": 999,
+    "image": "images/iphone15.jpg",
+    "rating": 4.7,
+    "description": "Latest iPhone with A17 Bionic chip, 5G support, and advanced camera system."
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S23",
+    "category": "Electronics",
+    "subcategory": "mobile",
+    "price": 899,
+    "image": "images/galaxy-s23.jpg",
+    "rating": 4.5,
+    "description": "Flagship Android phone with Snapdragon 8 Gen 2, excellent cameras, and 120Hz AMOLED display."
+  },
+  {
+    "id": 3,
+    "name": "Google Pixel 8",
+    "category": "Electronics",
+    "subcategory": "mobile",
+    "price": 799,
+    "image": "images/pixel8.jpg",
+    "rating": 4.4,
+    "description": "Google's newest phone with pure Android, AI camera features, and smooth 120Hz display."
+  },
+  {
+    "id": 4,
+    "name": "Xiaomi 14 Pro",
+    "category": "Electronics",
+    "subcategory": "mobile",
+    "price": 749,
+    "image": "images/xiaomi14pro.webp",
+    "rating": 4.4,
+    "description": "Flagship smartphone with Snapdragon processor, fast charging, premium AMOLED display, and advanced camera setup."
+  },
+  {
+    "id": 5,
+    "name": "Samsung Galaxy Tab S9",
+    "category": "Electronics",
+    "subcategory": "tablet",
+    "price": 499,
+    "image": "images/galaxy-tab.jpg",
+    "rating": 4.4,
+    "description": "High-resolution tablet with AMOLED display and long-lasting battery for productivity and entertainment."
+  },
+  {
+    "id": 6,
+    "name": "iPad Pro 12.9",
+    "category": "Electronics",
+    "subcategory": "tablet",
+    "price": 1099,
+    "image": "images/ipad-pro.jpg",
+    "rating": 4.8,
+    "description": "Apple tablet with M2 chip, Liquid Retina XDR display, and support for Apple Pencil."
+  },
+  {
+    "id": 7,
+    "name": "Lenovo Tab P12",
+    "category": "Electronics",
+    "subcategory": "tablet",
+    "price": 399,
+    "image": "images/lenovo-tab.jpg",
+    "rating": 4.3,
+    "description": "Android tablet with large display, stylus support, and solid performance for work and play."
+  },
+  {
+    "id": 8,
+    "name": "Huawei MatePad 11",
+    "category": "Electronics",
+    "subcategory": "tablet",
+    "price": 359,
+    "image": "images/huawei-tab.jpg",
+    "rating": 4.2,
+    "description": "Sleek tablet with high refresh rate, stylus support, and portable design."
+  },
+  {
+    "id": 9,
+    "name": "Gaming Laptop RTX 4070",
+    "category": "Electronics",
+    "subcategory": "gaming-laptop",
+    "price": 1200,
+    "image": "images/laptop-gaming.jpg",
+    "rating": 4.3,
+    "description": "High-performance laptop with RTX 4070 GPU, Intel i9 processor, 32GB RAM, and 1TB SSD."
+  },
+  {
+    "id": 10,
+    "name": "Dell Alienware M18",
+    "category": "Electronics",
+    "subcategory": "gaming-laptop",
+    "price": 1500,
+    "image": "images/alienware-m18.jpg",
+    "rating": 4.5,
+    "description": "Premium gaming laptop with top-tier CPU/GPU combo and high-refresh display."
+  },
+  {
+    "id": 11,
+    "name": "HP Omen 16",
+    "category": "Electronics",
+    "subcategory": "gaming-laptop",
+    "price": 1300,
+    "image": "images/hp-omen16.jpg",
+    "rating": 4.4,
+    "description": "Powerful gaming laptop with RTX graphics, fast SSD, and RGB keyboard."
+  },
+  {
+    "id": 12,
+    "name": "Asus ROG Strix G17",
+    "category": "Electronics",
+    "subcategory": "gaming-laptop",
+    "price": 1400,
+    "image": "images/asus-rog.jpg",
+    "rating": 4.6,
+    "description": "High-end gaming laptop with smooth 144Hz display, latest CPU/GPU, and sleek design."
+  },
+  {
+    "id": 13,
+    "name": "PlayStation 5 Console",
+    "category": "Consoles",
+    "subcategory": "PS5",
+    "price": 499,
+    "image": "images/ps5.jpg",
+    "rating": 4.5,
+    "description": "Next-gen gaming console with lightning-fast load times, stunning 4K graphics, and immersive DualSense controller."
+  },
+  {
+    "id": 14,
+    "name": "PlayStation 5 Digital Edition",
+    "category": "Consoles",
+    "subcategory": "PS5",
+    "price": 449,
+    "image": "images/ps5-digital.jpg",
+    "rating": 4.4,
+    "description": "PS5 without disc drive, perfect for digital gamers with lightning-fast load times."
+  },
+  {
+    "id": 15,
+    "name": "PS5 Slim Concept",
+    "category": "Consoles",
+    "subcategory": "PS5",
+    "price": 499,
+    "image": "images/ps5-slim.jpg",
+    "rating": 4.3,
+    "description": "Slim version of PS5 with same next-gen performance and compact design."
+  },
+  {
+    "id": 16,
+    "name": "PS5 Bundle - FC24 + Controller",
+    "category": "Consoles",
+    "subcategory": "PS5",
+    "price": 579,
+    "image": "images/ps5-bundle.jpg",
+    "rating": 4.7,
+    "description": "PS5 bundled with FC24 game and extra DualSense controller."
+  },
+  {
+    "id": 17,
+    "name": "PlayStation 4 Console",
+    "category": "Consoles",
+    "subcategory": "PS4",
+    "price": 399,
+    "image": "images/ps4.jpg",
+    "rating": 4.3,
+    "description": "Popular gaming console with great library of games and smooth 1080p gaming experience."
+  },
+  {
+    "id": 18,
+    "name": "PS4 Pro",
+    "category": "Consoles",
+    "subcategory": "PS4",
+    "price": 449,
+    "image": "images/ps4-pro.jpg",
+    "rating": 4.5,
+    "description": "Enhanced PS4 with 4K gaming support and improved graphics performance."
+  },
+  {
+    "id": 19,
+    "name": "PS4 Slim",
+    "category": "Consoles",
+    "subcategory": "PS4",
+    "price": 349,
+    "image": "images/ps4-slim.jpg",
+    "rating": 4.2,
+    "description": "Compact version of PS4 with same library of games and efficient design."
+  },
+  {
+    "id": 20,
+    "name": "PS4 Bundle - Fifa 23 + Controller",
+    "category": "Consoles",
+    "subcategory": "PS4",
+    "price": 429,
+    "image": "images/ps4-bundle.jpg",
+    "rating": 4.6,
+    "description": "PS4 bundled with Fifa 23 and extra controller for multiplayer fun."
+  },
+  {
+    "id": 21,
+    "name": "Xbox Series X",
+    "category": "Consoles",
+    "subcategory": "Xbox",
+    "price": 499,
+    "image": "images/xbox.avif",
+    "rating": 4.7,
+    "description": "The most powerful Xbox ever with 4K gaming at 120FPS, Quick Resume, and backwards compatibility."
+  },
+  {
+    "id": 22,
+    "name": "Xbox Series S",
+    "category": "Consoles",
+    "subcategory": "Xbox",
+    "price": 299,
+    "image": "images/xbox-series-s.avif",
+    "rating": 4.2,
+    "description": "Compact Xbox with fast load times, optimized for 1440p gaming and Game Pass access."
+  },
+  {
+    "id": 23,
+    "name": "Xbox One X",
+    "category": "Consoles",
+    "subcategory": "Xbox",
+    "price": 399,
+    "image": "images/xbox-one-x.avif",
+    "rating": 4.3,
+    "description": "Previous-gen Xbox with 4K gaming support and large game library."
+  },
+  {
+    "id": 24,
+    "name": "Xbox Series X Bundle - Halo Infinite",
+    "category": "Consoles",
+    "subcategory": "Xbox",
+    "price": 569,
+    "image": "images/xbox-bundle.avif",
+    "rating": 4.6,
+    "description": "Xbox Series X bundled with Halo Infinite game and extra controller."
+  },
+  {
+    "id": 25,
+    "name": "PS5 Game - Spider-Man",
+    "category": "Games",
+    "subcategory": "ps5-games",
+    "price": 69,
+    "image": "images/spider-man ps5 game.jpg",
+    "rating": 4.8,
+    "description": "Swing through Marvel's New York as Peter Parker in this action-packed open-world adventure."
+  },
+  {
+    "id": 26,
+    "name": "PS5 Game - Ratchet & Clank",
+    "category": "Games",
+    "subcategory": "ps5-games",
+    "price": 69,
+    "image": "images/ratchet-clank-ps5.jpg",
+    "rating": 4.5,
+    "description": "Fast-paced action platformer with stunning visuals and engaging gameplay."
+  },
+  {
+    "id": 27,
+    "name": "PS5 Game - Horizon Forbidden West",
+    "category": "Games",
+    "subcategory": "ps5-games",
+    "price": 69,
+    "image": "images/horizon-ps5.jpg",
+    "rating": 4.7,
+    "description": "Epic open-world adventure with breathtaking visuals and combat mechanics."
+  },
+  {
+    "id": 28,
+    "name": "PS5 Game - Demon’s Souls Remake",
+    "category": "Games",
+    "subcategory": "ps5-games",
+    "price": 69,
+    "image": "images/demons-souls-ps5.jpg",
+    "rating": 4.6,
+    "description": "Challenging action RPG with stunning graphics and refined gameplay."
+  },
+  {
+    "id": 29,
+    "name": "PS4 Game - FC 26",
+    "category": "Games",
+    "subcategory": "ps4-games",
+    "price": 59,
+    "image": "images/fc26-ps4.webp",
+    "rating": 4.6,
+    "description": "Popular football simulation game featuring updated teams, realistic gameplay, and online multiplayer modes."
+  },
+  {
+    "id": 30,
+    "name": "PS4 Game - Uncharted 4",
+    "category": "Games",
+    "subcategory": "ps4-games",
+    "price": 59,
+    "image": "images/uncharted4-ps4.jpg",
+    "rating": 4.6,
+    "description": "Action-adventure game with stunning visuals and cinematic storytelling."
+  },
+  {
+    "id": 31,
+    "name": "PS4 Game - The Last of Us Part II",
+    "category": "Games",
+    "subcategory": "ps4-games",
+    "price": 59,
+    "image": "images/last-of-us-ps4.jpg",
+    "rating": 4.8,
+    "description": "Emotional post-apocalyptic story with immersive gameplay and graphics."
+  },
+  {
+    "id": 32,
+    "name": "PS4 Game - Ghost of Tsushima",
+    "category": "Games",
+    "subcategory": "ps4-games",
+    "price": 59,
+    "image": "images/ghost-tsushima-ps4.jpg",
+    "rating": 4.7,
+    "description": "Open-world samurai adventure with beautiful landscapes and fluid combat."
+  },
+  {
+    "id": 33,
+    "name": "Xbox Game - Halo Infinite",
+    "category": "Games",
+    "subcategory": "xbox-games",
+    "price": 69,
+    "image": "images/halo-infinite.webp",
+    "rating": 4.6,
+    "description": "Experience the latest Halo campaign and multiplayer action on Xbox."
+  },
+  {
+    "id": 34,
+    "name": "Xbox Game - Forza Horizon 5",
+    "category": "Games",
+    "subcategory": "xbox-games",
+    "price": 69,
+    "image": "images/forza-horizon5.avif",
+    "rating": 4.7,
+    "description": "Open-world racing with stunning visuals and hundreds of cars to collect."
+  },
+  {
+    "id": 35,
+    "name": "Xbox Game - Gears 5",
+    "category": "Games",
+    "subcategory": "xbox-games",
+    "price": 69,
+    "image": "images/gears5.webp",
+    "rating": 4.5,
+    "description": "Intense third-person shooter with cooperative and competitive modes."
+  },
+  {
+    "id": 36,
+    "name": "Xbox Game - Fable Anniversary",
+    "category": "Games",
+    "subcategory": "xbox-games",
+    "price": 69,
+    "image": "images/fable.webp",
+    "rating": 4.4,
+    "description": "Classic action RPG remastered for modern consoles."
+  },
+  {
+    "id": 37,
+    "name": "Mechanical Keyboard RGB",
+    "category": "Accessories",
+    "subcategory": "Keyboard",
+    "price": 149,
+    "image": "images/Mechanical Keyboard.jpg",
+    "rating": 4.4,
+    "description": "RGB mechanical keyboard with hot-swappable switches, per-key lighting, and premium build."
+  },
+  {
+    "id": 38,
+    "name": "Gaming Keyboard - Logitech G915",
+    "category": "Accessories",
+    "subcategory": "Keyboard",
+    "price": 199,
+    "image": "images/logitech-g915.webp",
+    "rating": 4.6,
+    "description": "Wireless low-profile mechanical keyboard with programmable keys and RGB lighting."
+  },
+  {
+    "id": 39,
+    "name": "Corsair K70 RGB Keyboard",
+    "category": "Accessories",
+    "subcategory": "Keyboard",
+    "price": 159,
+    "image": "images/corsair-k70.webp",
+    "rating": 4.5,
+    "description": "Durable mechanical keyboard with customizable RGB lighting and macro keys."
+  },
+  {
+    "id": 40,
+    "name": "Razer BlackWidow V3",
+    "category": "Accessories",
+    "subcategory": "Keyboard",
+    "price": 169,
+    "image": "images/razer-blackwidow.webp",
+    "rating": 4.5,
+    "description": "Gaming mechanical keyboard with tactile switches and Chroma RGB."
+  },
+  {
+    "id": 41,
+    "name": "Gaming Mouse RGB",
+    "category": "Accessories",
+    "subcategory": "mouse",
+    "price": 89,
+    "image": "images/Gaming Mouse.jpg",
+    "rating": 4.6,
+    "description": "Precision gaming mouse with 25K DPI sensor, customizable RGB lighting, and 8 programmable buttons."
+  },
+  {
+    "id": 42,
+    "name": "Logitech G502 Hero",
+    "category": "Accessories",
+    "subcategory": "mouse",
+    "price": 79,
+    "image": "images/logitech-g502.webp",
+    "rating": 4.5,
+    "description": "High-performance gaming mouse with adjustable DPI, programmable buttons, and RGB lighting."
+  },
+  {
+    "id": 43,
+    "name": "Razer DeathAdder V2",
+    "category": "Accessories",
+    "subcategory": "mouse",
+    "price": 69,
+    "image": "images/razer-deathadder.webp",
+    "rating": 4.6,
+    "description": "Ergonomic gaming mouse with high-precision sensor and fast response time."
+  },
+  {
+    "id": 44,
+    "name": "SteelSeries Rival 3",
+    "category": "Accessories",
+    "subcategory": "mouse",
+    "price": 49,
+    "image": "images/steelseries-rival3.webp",
+    "rating": 4.3,
+    "description": "Affordable gaming mouse with smooth glide, RGB lighting, and reliable sensor."
+  },
+  {
+    "id": 45,
+    "name": "Gaming Headset Wireless",
+    "category": "Accessories",
+    "subcategory": "Headset",
+    "price": 129,
+    "image": "images/Gaming Headset.jpg",
+    "rating": 4.5,
+    "description": "Wireless gaming headset with 50mm drivers, 7.1 surround sound, noise-canceling mic, and 20-hour battery."
+  },
+  {
+    "id": 46,
+    "name": "Razer Kraken V3",
+    "category": "Accessories",
+    "subcategory": "Headset",
+    "price": 149,
+    "image": "images/razer-kraken.webp",
+    "rating": 4.6,
+    "description": "High-quality gaming headset with THX spatial audio and comfortable ear cushions."
+  },
+  {
+    "id": 47,
+    "name": "Logitech G Pro X Headset",
+    "category": "Accessories",
+    "subcategory": "Headset",
+    "price": 139,
+    "image": "images/logitech-gprox.webp",
+    "rating": 4.5,
+    "description": "Professional-grade gaming headset with Blue VO!CE mic technology and surround sound."
+  },
+  {
+    "id": 48,
+    "name": "HyperX Cloud II",
+    "category": "Accessories",
+    "subcategory": "Headset",
+    "price": 119,
+    "image": "images/hyperx-cloud2.webp",
+    "rating": 4.4,
+    "description": "Comfortable headset with 7.1 virtual surround sound and noise-canceling microphone."
+  }
+]

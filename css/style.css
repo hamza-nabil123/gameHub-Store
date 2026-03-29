@@ -1,0 +1,498 @@
+:root {
+    --gaming-dark: #1a1a1a;
+    --gaming-accent: #00ff88;
+    --gaming-secondary: #ff007a;
+}
+
+body {
+    background-color: var(--gaming-dark) !important;
+    color: #ffffff;
+    padding-top: 80px;
+    font-family: "Arial", sans-serif;
+}
+
+.navbar {
+    background: linear-gradient(135deg,
+            var(--gaming-dark) 0%,
+            #2d2d2d 100%) !important;
+    box-shadow: 0 4px 15px rgba(0, 255, 136, 0.3);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.8rem;
+    background: linear-gradient(45deg,
+            var(--gaming-accent),
+            var(--gaming-secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.nav-link {
+    color: #ffffff !important;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--gaming-accent) !important;
+    text-shadow: 0 0 10px var(--gaming-accent) !important;
+}
+
+.dropdown-menu {
+    background-color: var(--gaming-dark) !important;
+    border: 1px solid var(--gaming-accent) !important;
+}
+
+.dropdown-item {
+    color: #ffffff !important;
+}
+
+.dropdown-item:hover {
+    background-color: var(--gaming-accent) !important;
+    color: var(--gaming-dark) !important;
+}
+
+.cart-icon,
+.wishlist-icon {
+    position: relative;
+    font-size: 1.5rem;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.cart-icon:hover,
+.wishlist-icon:hover {
+    color: var(--gaming-accent) !important;
+    transform: scale(1.2);
+}
+
+@media (max-width: 991px) {
+    .navbar-collapse {
+        background: rgba(26, 26, 26, 0.98);
+        padding: 1rem;
+    }
+}
+
+.hero {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.4)),
+        url("../images/gameHub\ Hero\ Section.png");
+    background-size: cover;
+    background-position: 0 -10px;
+    height: 76vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    background: linear-gradient(45deg,
+            var(--gaming-accent),
+            var(--gaming-secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.btn-shop {
+    background: linear-gradient(45deg,
+            var(--gaming-accent),
+            var(--gaming-secondary)) !important;
+    border: none !important;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+.btn-shop:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 255, 136, 0.4);
+}
+
+.section-title {
+    color: var(--gaming-accent) !important;
+    font-weight: bold !important;
+    margin: 3rem 0 2rem !important;
+}
+
+.product-card,
+.category-card,
+.wishlist-card {
+    background: #2d2d2d;
+    border: 3px solid var(--gaming-accent) !important;
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.product-card:hover,
+.category-card:hover,
+.wishlist-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 255, 136, 0.3);
+    border-color: var(--gaming-secondary) !important;
+}
+
+.product-card-img {
+    height: 220px;
+}
+
+.stars {
+    font-size: 1.5rem;
+    color: var(--gaming-accent) !important;
+}
+
+.category-icon {
+    font-size: 4rem;
+    color: var(--gaming-accent) !important;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .product-card img,
+    .category-card img,
+    .wishlist-card img {
+        height: 200px;
+        object-fit: cover;
+    }
+}
+
+.no-products {
+    text-align: center;
+    padding: 4rem;
+    color: #ccc;
+}
+
+.breadcrumb {
+    background: #2d2d2d !important;
+    border-radius: 0;
+    margin-bottom: 2rem;
+    padding: 12px !important;
+}
+
+.breadcrumb-item a {
+    color: #ffffff;
+}
+
+.breadcrumb-item.active {
+    color: var(--gaming-accent) !important;
+}
+
+.wishlist-btn {
+    background: none;
+    border: 1px solid var(--gaming-accent) !important;
+    color: var(--gaming-accent) !important;
+    transition: all 0.3s ease;
+}
+
+.wishlist-btn:hover {
+    background: var(--gaming-accent) !important;
+    color: var(--gaming-dark) !important;
+    transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+    .product-card img {
+        height: 200px;
+        object-fit: cover;
+    }
+}
+
+.product-image {
+    height: 400px !important;
+    object-fit: cover;
+    border: 3px solid var(--gaming-accent) !important;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.product-image:hover {
+    border-color: var(--gaming-secondary) !important;
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 255, 136, 0.3);
+}
+
+.product-detail-card {
+    background: #2d2d2d;
+    border-radius: 10px;
+    border: 3px solid var(--gaming-accent) !important;
+    transition: all 0.3s ease;
+}
+
+.product-detail-card:hover {
+    transform: translateY(-10px);
+    border-radius: 10px;
+    box-shadow: 0 15px 30px rgba(0, 255, 136, 0.3);
+    border-color: var(--gaming-secondary) !important;
+}
+
+.price {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--gaming-accent) !important;
+}
+
+.btn-cart {
+    background: linear-gradient(45deg,
+            var(--gaming-accent),
+            var(--gaming-secondary));
+    border: none;
+    font-weight: bold;
+    padding: 12px 30px;
+}
+
+.btn-cart:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 255, 136, 0.4);
+}
+
+.not-found {
+    text-align: center;
+    padding: 5rem 1rem;
+    color: #ccc;
+}
+
+@media (max-width: 768px) {
+    .product-image {
+        height: 300px;
+    }
+
+    .price {
+        font-size: 2rem;
+    }
+}
+
+.cart-table {
+    background: #2d2d2d;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 255, 136, 0.2);
+}
+
+.cart-table th {
+    background: var(--gaming-accent) !important;
+    color: var(--gaming-dark) !important;
+    font-weight: bold;
+}
+
+.cart-image {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid var(--gaming-accent) !important;
+}
+
+.qty-input {
+    width: 70px;
+    border: 2px solid var(--gaming-accent) !important;
+    background: #2d2d2d;
+    color: #fff;
+    text-align: center;
+}
+
+.subtotal {
+    font-weight: bold;
+    color: var(--gaming-accent) !important;
+    font-size: 1.2rem;
+}
+
+.btn-remove {
+    background: none;
+    border: 1px solid #ff4444 !important;
+    color: #ff4444 !important;
+    padding: 5px 10px;
+}
+
+.btn-remove:hover {
+    background: #ff4444 !important;
+    color: white !important;
+}
+
+.total-price {
+    background: var(--gaming-accent);
+    color: var(--gaming-dark);
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 4rem;
+    color: #ccc;
+}
+
+.btn-update,
+.btn-checkout {
+    border: 2px solid var(--gaming-accent) !important;
+    color: var(--gaming-accent) !important;
+    font-weight: bold;
+    padding: 12px 30px;
+}
+
+.btn-update:hover,
+.btn-checkout:hover {
+    color: var(--gaming-dark) !important;
+    background: var(--gaming-accent) !important;
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 255, 136, 0.4);
+}
+
+@media (max-width: 768px) {
+    .cart-table {
+        font-size: 0.9rem;
+    }
+
+    .cart-image {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+.wishlist-image {
+    height: 250px;
+    width: 100%;
+}
+
+.btn-remove-wishlist {
+    background: none;
+    border: 2px solid #ff4444 !important;
+    color: #ff4444 !important;
+    flex: 1;
+}
+
+.btn-remove-wishlist:hover {
+    background: #ff4444 !important;
+    color: white !important;
+}
+
+.btn-add-cart {
+    background: linear-gradient(45deg,
+            var(--gaming-accent),
+            var(--gaming-secondary));
+    border: none;
+    color: var(--gaming-dark);
+    font-weight: bold;
+    flex: 1;
+}
+
+.btn-add-cart:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 255, 136, 0.4);
+}
+
+.empty-wishlist {
+    text-align: center;
+    padding: 5rem 2rem;
+    color: #ccc;
+}
+
+@media (max-width: 768px) {
+    .wishlist-image {
+        height: 200px;
+    }
+
+    .btn-group-sm {
+        gap: 0.5rem;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .product-card-img,
+    .category-card img,
+    .wishlist-card img {
+        height: 140px !important;
+    }
+
+
+    .cart-table {
+        font-size: 0.9rem;
+    }
+
+    .cart-image {
+        width: 60px;
+        height: 60px;
+    }
+
+    .product-image {
+        height: 260px;
+    }
+
+    .price {
+        font-size: 2rem;
+    }
+}
+
+
+.feature-card {
+    background: #2d2d2d;
+    border: 1px solid var(--gaming-accent);
+    transition: all 0.3s;
+    height: 100%;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 255, 136, 0.3);
+    border-color: var(--gaming-secondary) !important;
+}
+
+.feature-card h3 {
+    color: var(--gaming-accent);
+}
+
+.feature-card p {
+    color: white;
+}
+
+.contact-card {
+    background: #2d2d2d;
+    border: 1px solid var(--gaming-accent);
+}
+
+.contact-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 255, 136, 0.3);
+    border-color: var(--gaming-secondary) !important;
+}
+
+.contact-card h3 {
+    color: var(--gaming-accent);
+}
+
+.contact-card h5 {
+    color: #2d2d2d;
+}
+
+.form-control {
+    background: #2d2d2d;
+    border: 2px solid var(--gaming-accent) !important;
+    color: #fff;
+}
+
+.form-control:focus {
+    border-color: var(--gaming-secondary) !important;
+    box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+.contact-btn {
+    background: linear-gradient(45deg,
+            var(--gaming-accent),
+            var(--gaming-secondary));
+    border: none !important;
+    color: var(--gaming-dark) !important;
+    padding: 12px 30px !important;
+    font-weight: bold !important;
+}
+
+.contact-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 255, 136, 0.4);
+}
